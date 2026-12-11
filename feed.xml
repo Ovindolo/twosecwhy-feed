@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Two-Minute Why</title>
+    <link>https://www.youtube.com/@twosecwhy</link>
+    <atom:link href="https://ovindolo.github.io/twosecwhy-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Why things work, explained in two minutes. The longer companion to the Two-Sec Why shorts: one question, the mechanism behind it, and the takeaway — fact-checked, with Muse and Alex. New episodes every Tuesday, Thursday and Saturday.</description>
+    <language>en</language>
+    <copyright>Two-Sec Why</copyright>
+    <itunes:author>Two-Sec Why</itunes:author>
+    <itunes:owner>
+      <itunes:name>Two-Sec Why</itunes:name>
+      <itunes:email>Simoscrafts@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Why things work, explained in two minutes. The longer companion to the Two-Sec Why shorts: one question, the mechanism behind it, and the takeaway — fact-checked, with Muse and Alex. New episodes every Tuesday, Thursday and Saturday.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Education">
+      <itunes:category text="Science"/>
+    </itunes:category>
+    <itunes:image href="https://ovindolo.github.io/twosecwhy-feed/cover.jpg"/>
+    <item>
+      <title>Why Did a Paused VHS Tape Get That Band of Static?</title>
+      <description>Muse and Alex explain helical scan, tracking, and why pausing a VHS tape produced a band of static instead of a clean freeze frame. Two-Minute Why is the two-minute companion to the Two-Sec Why shorts.</description>
+      <pubDate>Fri, 11 Dec 2026 21:58:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-d054b38e-ffe1-4625-a51b-a64b93a78ae0.mp3" type="audio/mpeg" length="2303742"/>
+      <guid isPermaLink="false">two-minute-why-ep01-vhs-static-band</guid>
+      <itunes:duration>142</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
