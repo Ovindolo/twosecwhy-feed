@@ -50,5 +50,20 @@ Longer explainers on YouTube: https://www.youtube.com/@twosecwhy</description>
       <itunes:duration>143</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>How Does GPS Know Where You Are? Explained Simply</title>
+      <description>Muse and Alex explain how GPS really works: satellites broadcast their position and atomic-clock time, your phone turns signal delays into distances, a fourth satellite fixes its cheap clock, and Einstein's relativity corrections keep the system honest. Explained simply.
+
+This is the long-form companion to our Two-Sec Why shorts. Find the thirty-second animated versions on TikTok and YouTube (@twosecwhy), and the full video version of this episode on the Two-Sec Why YouTube channel.
+
+- TikTok (30-second diagrams): https://www.tiktok.com/@twosecwhy
+- Spotify (Two-Minute Why podcast): https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+- Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-8d0693f7-3f12-43c1-90e0-a11a4050992f.mp3" type="audio/mpeg" length="5238500"/>
+      <guid isPermaLink="false">two-minute-why-long-2026-12-16-gps</guid>
+      <itunes:duration>326</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
