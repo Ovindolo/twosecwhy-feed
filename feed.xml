@@ -65,5 +65,19 @@ This is the long-form companion to our Two-Sec Why shorts. Find the thirty-secon
       <itunes:duration>326</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why do you see lightning before you hear thunder?</title>
+      <description>Why do you see lightning before you hear thunder? Muse and Alex explain that the flash and the bang start at the same strike: lightning heats air to roughly 50,000 degrees Fahrenheit, the air explodes outward as a shock wave — thunder — and then light simply outruns sound. Includes the flash-to-bang rule (divide by five for miles, by three for kilometres), why distant thunder rumbles, and why the rule shifts slightly with temperature.
+
+Watch the 30-second animated version on Two-Sec Why (TikTok @twosecwhy and YouTube @twosecwhy).
+
+Watch the 30-second version: https://www.tiktok.com/@twosecwhy
+Longer explainers on YouTube: https://www.youtube.com/@twosecwhy</description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-d424570d-50c1-4c7a-a845-b95ef89c5125.mp3" type="audio/mpeg" length="2215652"/>
+      <guid isPermaLink="false">two-minute-why-ep03-lightning-thunder</guid>
+      <itunes:duration>137</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
