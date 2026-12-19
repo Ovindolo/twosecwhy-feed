@@ -94,5 +94,19 @@ This is the long-form companion to our Two-Sec Why shorts. Find the thirty-secon
       <itunes:duration>349</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why does hot water sometimes freeze faster than cold water?</title>
+      <description>Why does hot water sometimes freeze faster than cold water? Muse and Alex unpack the Mpemba effect with the nuance it deserves: under controlled conditions, hotter water takes longer to cool to zero degrees — but freezing is a second race, the race to form the first ice crystal. Supercooling, evaporation, convection and dissolved gases can occasionally let the hot cup show ice first. Named after Tanzanian student Erasto Mpemba, still debated by physicists.
+
+See the thirty-second animated version on Two-Sec Why (TikTok and YouTube: @twosecwhy).
+
+Watch the 30-second version: https://www.tiktok.com/@twosecwhy
+Longer explainers on YouTube: https://www.youtube.com/@twosecwhy</description>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-8bdb5c4e-20e2-4c2c-be78-6cb5eaa46f8f.mp3" type="audio/mpeg" length="2345828"/>
+      <guid isPermaLink="false">two-minute-why-ep04-mpemba-effect</guid>
+      <itunes:duration>145</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
