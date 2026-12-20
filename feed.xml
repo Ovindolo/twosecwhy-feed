@@ -108,5 +108,21 @@ Longer explainers on YouTube: https://www.youtube.com/@twosecwhy</description>
       <itunes:duration>145</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why do onions make you cry?</title>
+      <description>Why do onions make you cry? Muse and Alex explain the onion's chemical defense: cutting breaks its cells, enzymes that were kept apart mix, and they help create a volatile gas that irritates the nerves in your eyes, so your tear glands flush it away. They also cover why a sharp knife, a chilled onion, moving air, or cutting under water can reduce the tears.
+
+Watch the matching 30-second short on Two-Sec Why (TikTok and YouTube).
+
+- TikTok (Two-Sec Why): https://www.tiktok.com/@twosecwhy
+- YouTube (Two-Sec Why): https://www.youtube.com/@twosecwhy
+- Spotify (Two-Minute Why): https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+- Apple Podcasts (Two-Minute Why): https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-e938336b-075d-4fcd-a748-5bfc75e3f677.mp3" type="audio/mpeg" length="2081252"/>
+      <guid isPermaLink="false">two-minute-why-2026-12-20-onions</guid>
+      <itunes:duration>128</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
