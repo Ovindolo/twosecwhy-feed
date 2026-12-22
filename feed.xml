@@ -124,5 +124,21 @@ Watch the matching 30-second short on Two-Sec Why (TikTok and YouTube).
       <itunes:duration>128</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why does ice float on water?</title>
+      <description>Why does ice float on water? Muse and Alex explain water's density anomaly: hydrogen bonds that constantly break and reform in liquid water lock into an open hexagonal lattice in ice, making ice about nine percent less dense than the liquid it came from. That's why icebergs hide about ninety percent of themselves underwater, why liquid water is densest at about four degrees, and why lakes freeze top-down while fish survive the winter below.
+
+See the thirty-second animated version on Two-Sec Why (TikTok and YouTube: @twosecwhy).
+
+Watch the 30-second version: https://www.tiktok.com/@twosecwhy
+Longer explainers on YouTube: https://www.youtube.com/@twosecwhy
+Listen on Spotify: https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+Listen on Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-9c6314d8-01cc-4102-a657-75d8b19b2dbf.mp3" type="audio/mpeg" length="2315108"/>
+      <guid isPermaLink="false">two-minute-why-ep05-ice-floats</guid>
+      <itunes:duration>143</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
