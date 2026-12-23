@@ -140,5 +140,20 @@ Listen on Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/i
       <itunes:duration>143</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>How Do Vaccines Train Your Immune System? Explained Simply</title>
+      <description>Muse and Alex explain how vaccines train the immune system: a harmless antigen preview, B cells making antibodies, T cells clearing infected cells, and memory cells that respond faster next time. The general mechanism, explained simply. Not medical advice.
+
+This is the long-form companion to our Two-Sec Why shorts. Find the thirty-second animated versions on TikTok and YouTube (@twosecwhy), and the full video version of this episode on the Two-Sec Why YouTube channel.
+
+- TikTok (30-second diagrams): https://www.tiktok.com/@twosecwhy
+- Spotify (Two-Minute Why podcast): https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+- Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-9d73b41c-bf5a-4284-a153-b33a7e31c07e.mp3" type="audio/mpeg" length="5554532"/>
+      <guid isPermaLink="false">two-minute-why-long-2026-12-23-vaccines</guid>
+      <itunes:duration>345</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
