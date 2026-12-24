@@ -155,5 +155,19 @@ This is the long-form companion to our Two-Sec Why shorts. Find the thirty-secon
       <itunes:duration>345</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why is snow white if ice is clear?</title>
+      <description>Snow is made of ice, and ice is clear — so why does a fresh snowfall look bright white? Muse and Alex follow a beam of sunlight through a single crystal, then through a pile of countless crystals and air pockets, to show how bending and bouncing at every tiny edge sends every color back to your eyes. They also explain the kitchen test (a solid ice cube versus shaved flakes) and the twist: deep snow and glacier ice can look blue, because red light is gradually absorbed on the long trip through the ice. Prefer the thirty-second version? Watch the matching short on Two-Sec Why on TikTok and YouTube.
+
+Watch the 30-second version: https://www.tiktok.com/@twosecwhy
+Longer explainers on YouTube: https://www.youtube.com/@twosecwhy
+Listen on Spotify: https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+Listen on Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-c6ff51e9-941e-430d-af0a-2f637b59aa2c.mp3" type="audio/mpeg" length="2230628"/>
+      <guid isPermaLink="false">two-minute-why-ep06-snow-white</guid>
+      <itunes:duration>138</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
