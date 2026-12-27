@@ -198,5 +198,21 @@ Listen on Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/i
       <itunes:duration>143</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why is the sky blue, but sunsets are red?</title>
+      <description>Why is the sky blue, but sunsets are red? Muse and Alex explain Rayleigh scattering: air molecules scatter short blue wavelengths far more strongly than long red ones, so blue light reaches your eyes from all over the daytime sky. At sunset, sunlight travels through much more air, the blue is scattered out of the direct beam, and red and orange remain.
+
+Watch the matching 30-second short on Two-Sec Why (TikTok and YouTube).
+
+- TikTok (Two-Sec Why): https://www.tiktok.com/@twosecwhy
+- YouTube (Two-Sec Why): https://www.youtube.com/@twosecwhy
+- Spotify (Two-Minute Why): https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+- Apple Podcasts (Two-Minute Why): https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-609412a2-d906-40c9-8681-6af42ea2c622.mp3" type="audio/mpeg" length="2108900"/>
+      <guid isPermaLink="false">two-minute-why-2026-12-27-blue-sky</guid>
+      <itunes:duration>130</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
