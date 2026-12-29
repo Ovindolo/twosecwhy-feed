@@ -230,5 +230,23 @@ This is the long-form audio of our Two-Sec Why YouTube episode of the same name 
       <itunes:duration>337</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why does metal feel colder than wood at the same temperature?</title>
+      <description>Muse and Alex explain why metal feels colder than wood at the same temperature: your hand measures heat flow, not temperature. A thermometer test proves both objects sit at room temperature, but steel conducts heat at roughly 50 W/m·K while pine manages only about 0.12 — so heat rushes out of your fingers into metal, your skin cools fast, and your nerves report cold. Plus: why ice melts faster on metal, and why a metal bench in summer sun flips the effect.
+
+Watch the 30-second version on Two-Sec Why (TikTok @twosecwhy and YouTube).
+
+Two-Minute Why: one everyday question, explained in about two minutes.
+
+Watch the 30-second version: https://www.tiktok.com/@twosecwhy
+Longer explainers on YouTube: https://www.youtube.com/@twosecwhy
+Listen on Spotify: https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+Listen on Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-da82cc4b-2545-4211-876e-059955380772.mp3" type="audio/mpeg" length="2481380"/>
+      <guid isPermaLink="false">two-minute-why-ep08-metal-wood</guid>
+      <itunes:duration>153</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
