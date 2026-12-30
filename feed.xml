@@ -248,5 +248,20 @@ Listen on Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/i
       <itunes:duration>153</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>What Is a Black Hole, Really? Explained Simply</title>
+      <description>Muse and Alex explain what a black hole really is: mass squeezed inside an event horizon where escape would need faster than light, how stellar and supermassive black holes form, glowing accretion disks, the famous shadow images, and the open questions. Explained simply.
+
+This is the long-form companion to our Two-Sec Why shorts. Find the thirty-second animated versions on TikTok and YouTube (@twosecwhy), and the full video version of this episode on the Two-Sec Why YouTube channel.
+
+- TikTok (30-second diagrams): https://www.tiktok.com/@twosecwhy
+- Spotify (Two-Minute Why podcast): https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+- Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-2ac3ef1d-6907-48ff-8de6-76736b898374.mp3" type="audio/mpeg" length="6729188"/>
+      <guid isPermaLink="false">two-minute-why-long-2026-12-30-black-holes</guid>
+      <itunes:duration>419</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
