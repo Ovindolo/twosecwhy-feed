@@ -263,5 +263,23 @@ This is the long-form companion to our Two-Sec Why shorts. Find the thirty-secon
       <itunes:duration>419</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Why does the new year start on January 1?</title>
+      <description>Muse and Alex trace January 1 from Janus, the two-faced Roman god of beginnings, through Rome's consuls taking office on January 1 in 153 BCE, Caesar's Julian calendar of 45 BCE, medieval Europe's drift to March 25, and Pope Gregory XIII's reform of 1582 — which restored January 1 but took centuries to spread (Britain switched only in 1752). Plus the new years that never went away: Chinese New Year, Nowruz, and Ethiopia's September new year.
+
+Watch the 30-second version on Two-Sec Why (TikTok @twosecwhy and YouTube).
+
+Two-Minute Why: one everyday question, explained in about two minutes.
+
+Watch the 30-second version: https://www.tiktok.com/@twosecwhy
+Longer explainers on YouTube: https://www.youtube.com/@twosecwhy
+Listen on Spotify: https://open.spotify.com/show/5NFF51hCqLlrz2iZdpfHdf
+Listen on Apple Podcasts: https://podcasts.apple.com/us/podcast/two-minute-why/id6846217789</description>
+      <pubDate>Thu, 31 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1518578098000925/cddf4bf6-2487-401c-8c5c-3441c48d8b01/ep-b125b44a-20e7-4097-93e4-c2d565456c1b.mp3" type="audio/mpeg" length="2663012"/>
+      <guid isPermaLink="false">two-minute-why-ep09-january-first</guid>
+      <itunes:duration>165</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
